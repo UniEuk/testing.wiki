@@ -1,5 +1,5 @@
-UniEuk / EukMap TSV import/export Format
-===============================
+# UniEuk / EukMap TSV import/export Format
+
 The TSV format is the primary format supported by the EukMap platform to import
 and export taxon related information. It is also used to replace/update taxa
 during the _replace_ operation.

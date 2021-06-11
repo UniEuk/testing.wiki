@@ -6,9 +6,9 @@ during the _replace_ operation.
 
 The first line of the file must be a header describing / identifying all fields
 used within the file. The first field must be titled `taxon` and include the
-full taxonomic clasification of a taxon, separated by semi-colons (see below
+full taxonomic classification of a taxon, separated by semi-colons (see below
 for details). If the header line is omitted, the parser will ignore all fields
-except the first field containing the taxon (and its classificatoin). All
+except the first field containing the taxon (and its classification). All
 fields except the `taxon` field are optional and any number of additional
 fields may be specified.
 
@@ -25,7 +25,7 @@ a certain field, trailing empty fields may be skipped/omitted.
 The parser supports two types of fields: supported (named) fields and custom
 fields. Named fields are converted to 'internal' types and may include lists.
 Unless otherwise noted (see below), list items must be separated by semi-colon,
-items will be support alphnumerically, and duplicate items will be ignored.
+items will be support alphanumerically, and duplicate items will be ignored.
 
 ## Update / Replace Taxon
 
